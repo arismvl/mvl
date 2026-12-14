@@ -1,6 +1,6 @@
 # mvl
 
-cool little vibe coded tool i made for apex qol shenanigans: res switching, fov, custom settings, crosshair, sens cm/360 and more.
+cool little vibe coded tool i've made for apex qol shenanigans: res switching, fov, custom settings, crosshair, sens cm/360 and more.
 i also maliciously stole the [recoil smoothing trainer](https://www.apexrecoilstrafing.com/) and  [superglide trainer](https://apexmovement.tech/superglidetrainer/) and added them as overlays.
 
 ## Download
