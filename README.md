@@ -1,12 +1,11 @@
 # mvl
 
-A Windows tool for Apex Legends: resolution, fov, sensitivity and ads per optic, binds, launch options, profiles,
-a crosshair overlay, strafe / tac reload / superglide trainers, a ring timer, and Windows and NVIDIA settings for Apex.
+cool little vibe coded tool i made for apex qol shenanigans: res switching, fov, custom settings, crosshair, sens cm/360 and more.
+i also maliciously stole the [recoil smoothing trainer](https://www.apexrecoilstrafing.com/) and  [superglide trainer](https://apexmovement.tech/superglidetrainer/) and added them as overlays.
 
 ## Download
 
-Get the newest `mvl-v….exe` from [Releases](https://github.com/arismvl/mvl/releases/latest). It's portable: just run it.
-From v5.10 on, mvl updates itself. Every release is signed, and mvl only installs updates carrying that signature.
+get the newest `mvl-v….exe` from [releases](https://github.com/arismvl/mvl/releases/latest). it's portable: just run it.
 
-The overlays only read your mouse and keyboard and draw in mvl's own window. They never press keys, send input to Apex,
+the overlays only read your mouse and keyboard and draw in mvl's own window. they never press keys, send input to apex,
 or read or change the game's memory.
