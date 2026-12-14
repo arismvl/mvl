@@ -6,6 +6,6 @@ i also maliciously stole the [recoil smoothing trainer](https://www.apexrecoilst
 ## Download
 
 get the newest `mvl-v….exe` from [releases](https://github.com/arismvl/mvl/releases/latest). it's portable: just run it.
-
+each new release it will auto update.
 the overlays only read your mouse and keyboard and draw in mvl's own window. they never press keys, send input to apex,
 or read or change the game's memory.
